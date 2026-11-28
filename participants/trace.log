@@ -1,0 +1,566 @@
+# Operation Dead Drop - Trace Log
+
+[Step 1] pos=(1, 1)  actions_left=100
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=START
+  TOLD:    pos=(1, 1) tremor=False signal=NONE safe=3 mines=0 file_cands=58
+  ASKED:   safe((1, 2))? => YES
+  PROOF:
+    Cell (1, 2): visited => proven not a mine
+  ACTION:  ('MOVE', 'E')
+
+[Step 2] pos=(1, 2)  actions_left=99
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 2) tremor=False signal=NONE safe=5 mines=0 file_cands=55
+  ASKED:   safe((1, 3))? => YES
+  PROOF:
+    Cell (1, 3): mine_weight=0 / total_weight=5494021
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 3] pos=(1, 3)  actions_left=98
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 3) tremor=False signal=NONE safe=7 mines=0 file_cands=52
+  ASKED:   safe((2, 3))? => YES
+  PROOF:
+    Cell (2, 3): mine_weight=0 / total_weight=4611376
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 4] pos=(2, 3)  actions_left=97
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 3) tremor=False signal=NONE safe=9 mines=0 file_cands=49
+  ASKED:   safe((2, 4))? => YES
+  PROOF:
+    Cell (2, 4): mine_weight=0 / total_weight=3846051
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 5] pos=(2, 4)  actions_left=96
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 4) tremor=False signal=NONE safe=11 mines=0 file_cands=46
+  ASKED:   safe((3, 4))? => YES
+  PROOF:
+    Cell (3, 4): mine_weight=0 / total_weight=3185936
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 6] pos=(3, 4)  actions_left=95
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 4) tremor=False signal=NONE safe=13 mines=0 file_cands=43
+  ASKED:   safe((4, 4))? => YES
+  PROOF:
+    Cell (4, 4): mine_weight=0 / total_weight=2619785
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 7] pos=(4, 4)  actions_left=94
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 4) tremor=False signal=NONE safe=16 mines=0 file_cands=38
+  ASKED:   safe((4, 3))? => YES
+  PROOF:
+    Cell (4, 3): mine_weight=0 / total_weight=1924180
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 8] pos=(4, 3)  actions_left=93
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 3) tremor=False signal=NONE safe=18 mines=0 file_cands=35
+  ASKED:   safe((4, 2))? => YES
+  PROOF:
+    Cell (4, 2): mine_weight=0 / total_weight=1549119
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 9] pos=(4, 2)  actions_left=92
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 2) tremor=True signal=NONE safe=18 mines=0 file_cands=33
+  ASKED:   safe((3, 3))? => YES
+  PROOF:
+    Cell (3, 3): mine_weight=0 / total_weight=450770
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 10] pos=(4, 3)  actions_left=91
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 3) tremor=False signal=NONE safe=18 mines=0 file_cands=33
+  ACTION:  ('MOVE', 'S')
+
+[Step 11] pos=(3, 3)  actions_left=90
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 3) tremor=False signal=NONE safe=19 mines=0 file_cands=33
+  ASKED:   safe((3, 2))? => YES
+  PROOF:
+    Cell (3, 2): mine_weight=0 / total_weight=286595
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 12] pos=(3, 2)  actions_left=89
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 2) tremor=False signal=NONE safe=20 mines=0 file_cands=33
+  ASKED:   safe((3, 1))? => YES
+  PROOF:
+    Cell (3, 1): mine_weight=0 / total_weight=260925
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 13] pos=(3, 1)  actions_left=88
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 1) tremor=False signal=NONE safe=21 mines=1 file_cands=33
+  ASKED:   safe((2, 1))? => YES
+  PROOF:
+    Cell (2, 1): visited => proven not a mine
+  ACTION:  ('MOVE', 'S')
+
+[Step 14] pos=(2, 1)  actions_left=87
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 1) tremor=False signal=NONE safe=21 mines=1 file_cands=33
+  ASKED:   safe((2, 2))? => YES
+  PROOF:
+    Cell (2, 2): mine_weight=0 / total_weight=124271
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 15] pos=(2, 2)  actions_left=86
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 2) tremor=False signal=NONE safe=21 mines=1 file_cands=33
+  ASKED:   safe((1, 4))? => YES
+  PROOF:
+    Cell (1, 4): mine_weight=0 / total_weight=124271
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 16] pos=(2, 3)  actions_left=85
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 3) tremor=False signal=NONE safe=21 mines=1 file_cands=33
+  ACTION:  ('MOVE', 'E')
+
+[Step 17] pos=(2, 4)  actions_left=84
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 4) tremor=False signal=NONE safe=21 mines=1 file_cands=33
+  ACTION:  ('MOVE', 'S')
+
+[Step 18] pos=(1, 4)  actions_left=83
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 4) tremor=False signal=NONE safe=22 mines=1 file_cands=32
+  ASKED:   safe((1, 5))? => YES
+  PROOF:
+    Cell (1, 5): mine_weight=0 / total_weight=112750
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 19] pos=(1, 5)  actions_left=82
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 5) tremor=False signal=NONE safe=23 mines=1 file_cands=31
+  ASKED:   safe((1, 6))? => YES
+  PROOF:
+    Cell (1, 6): mine_weight=0 / total_weight=102050
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 20] pos=(1, 6)  actions_left=81
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 6) tremor=False signal=NONE safe=25 mines=1 file_cands=29
+  ASKED:   safe((1, 7))? => YES
+  PROOF:
+    Cell (1, 7): mine_weight=0 / total_weight=82954
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 21] pos=(1, 7)  actions_left=80
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(1, 7) tremor=False signal=NONE safe=27 mines=1 file_cands=27
+  ASKED:   safe((2, 7))? => YES
+  PROOF:
+    Cell (2, 7): mine_weight=0 / total_weight=66675
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 22] pos=(2, 7)  actions_left=79
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 7) tremor=False signal=NONE safe=29 mines=1 file_cands=25
+  ASKED:   safe((3, 7))? => YES
+  PROOF:
+    Cell (3, 7): mine_weight=0 / total_weight=52921
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 23] pos=(3, 7)  actions_left=78
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 7) tremor=False signal=NONE safe=32 mines=1 file_cands=23
+  ASKED:   safe((3, 8))? => YES
+  PROOF:
+    Cell (3, 8): mine_weight=0 / total_weight=36425
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 24] pos=(3, 8)  actions_left=77
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 8) tremor=False signal=NONE safe=33 mines=1 file_cands=22
+  ASKED:   safe((4, 8))? => YES
+  PROOF:
+    Cell (4, 8): mine_weight=0 / total_weight=31900
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 25] pos=(4, 8)  actions_left=76
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 8) tremor=False signal=NONE safe=34 mines=1 file_cands=21
+  ASKED:   safe((5, 8))? => YES
+  PROOF:
+    Cell (5, 8): mine_weight=0 / total_weight=27811
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 26] pos=(5, 8)  actions_left=75
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(5, 8) tremor=True signal=NONE safe=34 mines=1 file_cands=18
+  ASKED:   safe((4, 7))? => YES
+  PROOF:
+    Cell (4, 7): mine_weight=0 / total_weight=6985
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 27] pos=(4, 8)  actions_left=74
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 8) tremor=False signal=NONE safe=34 mines=1 file_cands=18
+  ACTION:  ('MOVE', 'W')
+
+[Step 28] pos=(4, 7)  actions_left=73
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 7) tremor=True signal=NONE safe=34 mines=1 file_cands=18
+  ASKED:   safe((3, 6))? => YES
+  PROOF:
+    Cell (3, 6): mine_weight=0 / total_weight=4034
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 29] pos=(3, 7)  actions_left=72
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 7) tremor=False signal=NONE safe=34 mines=1 file_cands=18
+  ACTION:  ('MOVE', 'W')
+
+[Step 30] pos=(3, 6)  actions_left=71
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 6) tremor=True signal=NONE safe=34 mines=2 file_cands=18
+  ASKED:   safe((2, 6))? => YES
+  PROOF:
+    Cell (2, 6): mine_weight=0 / total_weight=731
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 31] pos=(2, 6)  actions_left=70
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 6) tremor=False signal=NONE safe=34 mines=2 file_cands=18
+  ASKED:   safe((2, 5))? => YES
+  PROOF:
+    Cell (2, 5): mine_weight=0 / total_weight=731
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 32] pos=(2, 5)  actions_left=69
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(2, 5) tremor=False signal=NONE safe=34 mines=2 file_cands=18
+  ASKED:   safe((3, 5))? => YES
+  PROOF:
+    Cell (3, 5): mine_weight=0 / total_weight=731
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 33] pos=(3, 5)  actions_left=68
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(3, 5) tremor=False signal=NONE safe=34 mines=2 file_cands=18
+  ASKED:   safe((4, 5))? => YES
+  PROOF:
+    Cell (4, 5): mine_weight=0 / total_weight=731
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 34] pos=(4, 5)  actions_left=67
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 5) tremor=True signal=NONE safe=34 mines=2 file_cands=17
+  ASKED:   safe((5, 4))? => YES
+  PROOF:
+    Cell (5, 4): mine_weight=0 / total_weight=731
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 35] pos=(4, 4)  actions_left=66
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(4, 4) tremor=False signal=NONE safe=34 mines=2 file_cands=17
+  ACTION:  ('MOVE', 'N')
+
+[Step 36] pos=(5, 4)  actions_left=65
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(5, 4) tremor=False signal=NONE safe=36 mines=2 file_cands=16
+  ASKED:   safe((5, 5))? => YES
+  PROOF:
+    Cell (5, 5): mine_weight=0 / total_weight=627
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 37] pos=(5, 5)  actions_left=64
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(5, 5) tremor=True signal=NONE safe=36 mines=2 file_cands=14
+  ASKED:   safe((6, 4))? => YES
+  PROOF:
+    Cell (6, 4): mine_weight=0 / total_weight=96
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 38] pos=(5, 4)  actions_left=63
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(5, 4) tremor=False signal=NONE safe=36 mines=2 file_cands=14
+  ACTION:  ('MOVE', 'N')
+
+[Step 39] pos=(6, 4)  actions_left=62
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 4) tremor=False signal=NONE safe=39 mines=3 file_cands=12
+  ASKED:   safe((7, 4))? => YES
+  PROOF:
+    Cell (7, 4): mine_weight=0 / total_weight=43
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 40] pos=(7, 4)  actions_left=61
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 4) tremor=True signal=NONE safe=39 mines=3 file_cands=8
+  ASKED:   safe((6, 5))? => YES
+  PROOF:
+    Cell (6, 5): mine_weight=0 / total_weight=6
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 41] pos=(6, 4)  actions_left=60
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 4) tremor=False signal=NONE safe=39 mines=3 file_cands=8
+  ACTION:  ('MOVE', 'E')
+
+[Step 42] pos=(6, 5)  actions_left=59
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 5) tremor=False signal=NONE safe=41 mines=3 file_cands=8
+  ASKED:   safe((6, 6))? => YES
+  PROOF:
+    Cell (6, 6): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 43] pos=(6, 6)  actions_left=58
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 6) tremor=True signal=NONE safe=43 mines=3 file_cands=6
+  ASKED:   safe((6, 7))? => YES
+  PROOF:
+    Cell (6, 7): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 44] pos=(6, 7)  actions_left=57
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 7) tremor=True signal=NONE safe=44 mines=3 file_cands=5
+  ASKED:   safe((7, 7))? => YES
+  PROOF:
+    Cell (7, 7): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 45] pos=(7, 7)  actions_left=56
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 7) tremor=False signal=NONE safe=46 mines=3 file_cands=4
+  ASKED:   safe((8, 7))? => YES
+  PROOF:
+    Cell (8, 7): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 46] pos=(8, 7)  actions_left=55
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(8, 7) tremor=False signal=NONE safe=48 mines=3 file_cands=4
+  ASKED:   safe((8, 8))? => YES
+  PROOF:
+    Cell (8, 8): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'E')
+
+[Step 47] pos=(8, 8)  actions_left=54
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(8, 8) tremor=False signal=NONE safe=48 mines=3 file_cands=4
+  ASKED:   safe((7, 8))? => YES
+  PROOF:
+    Cell (7, 8): mine_weight=0 / total_weight=4
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 48] pos=(7, 8)  actions_left=53
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 8) tremor=False signal=NONE safe=49 mines=4 file_cands=4
+  ASKED:   safe((6, 8))? => YES
+  PROOF:
+    Cell (6, 8): mine_weight=0 / total_weight=2
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 49] pos=(6, 8)  actions_left=52
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(6, 8) tremor=False signal=NONE safe=49 mines=4 file_cands=4
+  ASKED:   safe((7, 6))? => YES
+  PROOF:
+    Cell (7, 6): mine_weight=0 / total_weight=2
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 50] pos=(7, 8)  actions_left=51
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 8) tremor=False signal=NONE safe=49 mines=4 file_cands=4
+  ACTION:  ('MOVE', 'W')
+
+[Step 51] pos=(7, 7)  actions_left=50
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 7) tremor=False signal=NONE safe=49 mines=4 file_cands=4
+  ACTION:  ('MOVE', 'W')
+
+[Step 52] pos=(7, 6)  actions_left=49
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 6) tremor=False signal=NONE safe=49 mines=4 file_cands=4
+  ASKED:   safe((8, 6))? => YES
+  PROOF:
+    Cell (8, 6): mine_weight=0 / total_weight=2
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 53] pos=(8, 6)  actions_left=48
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(8, 6) tremor=False signal=NONE safe=50 mines=4 file_cands=4
+  ASKED:   safe((8, 5))? => YES
+  PROOF:
+    Cell (8, 5): mine_weight=0 / total_weight=2
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 54] pos=(8, 5)  actions_left=47
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(8, 5) tremor=True signal=NONE safe=51 mines=5 file_cands=4
+  ASKED:   safe((7, 5))? => YES
+  PROOF:
+    Cell (7, 5): mine_weight=0 / total_weight=1
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'S')
+
+[Step 55] pos=(7, 5)  actions_left=46
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 5) tremor=False signal=NONE safe=51 mines=5 file_cands=4
+  ASKED:   safe((7, 3))? => YES
+  PROOF:
+    Cell (7, 3): mine_weight=0 / total_weight=1
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 56] pos=(7, 4)  actions_left=45
+  PERCEPT: tremor=True  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 4) tremor=True signal=NONE safe=51 mines=5 file_cands=4
+  ACTION:  ('MOVE', 'W')
+
+[Step 57] pos=(7, 3)  actions_left=44
+  PERCEPT: tremor=False  signal=NONE  has_file=False  last=OK
+  TOLD:    pos=(7, 3) tremor=False signal=NONE safe=53 mines=5 file_cands=2
+  ASKED:   safe((8, 3))? => YES
+  PROOF:
+    Cell (8, 3): mine_weight=0 / total_weight=1
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'N')
+
+[Step 58] pos=(8, 3)  actions_left=43
+  PERCEPT: tremor=True  signal=WEAK  has_file=False  last=OK
+  TOLD:    pos=(8, 3) tremor=True signal=WEAK safe=54 mines=5 file_cands=1
+  ASKED:   safe((8, 2))? => YES
+  PROOF:
+    Cell (8, 2): mine_weight=0 / total_weight=1
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 59] pos=(8, 2)  actions_left=42
+  PERCEPT: tremor=False  signal=STRONG  has_file=False  last=OK
+  TOLD:    pos=(8, 2) tremor=False signal=STRONG safe=55 mines=5 file_cands=1
+  ASKED:   safe((8, 1))? => YES
+  PROOF:
+    Cell (8, 1): mine_weight=0 / total_weight=1
+    => Proven SAFE by propositional model enumeration
+  ACTION:  ('MOVE', 'W')
+
+[Step 60] pos=(8, 1)  actions_left=41
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=FOUND_FILE
+  TOLD:    pos=(8, 1) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'E')
+
+[Step 61] pos=(8, 2)  actions_left=40
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(8, 2) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'E')
+
+[Step 62] pos=(8, 3)  actions_left=39
+  PERCEPT: tremor=True  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(8, 3) tremor=True signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 63] pos=(7, 3)  actions_left=38
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(7, 3) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'E')
+
+[Step 64] pos=(7, 4)  actions_left=37
+  PERCEPT: tremor=True  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(7, 4) tremor=True signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 65] pos=(6, 4)  actions_left=36
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(6, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 66] pos=(5, 4)  actions_left=35
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(5, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 67] pos=(4, 4)  actions_left=34
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(4, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 68] pos=(3, 4)  actions_left=33
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(3, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 69] pos=(2, 4)  actions_left=32
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(2, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'S')
+
+[Step 70] pos=(1, 4)  actions_left=31
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(1, 4) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'W')
+
+[Step 71] pos=(1, 3)  actions_left=30
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(1, 3) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'W')
+
+[Step 72] pos=(1, 2)  actions_left=29
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(1, 2) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ACTION:  ('MOVE', 'W')
+
+[Step 73] pos=(1, 1)  actions_left=28
+  PERCEPT: tremor=False  signal=NONE  has_file=True  last=OK
+  TOLD:    pos=(1, 1) tremor=False signal=NONE safe=56 mines=5 file_cands=0
+  ASKED:   at_MP? => YES
+  ASKED:   has_file? => YES
+  ACTION:  ('EXTRACT',)
+
+[MISSION END]
+  map: map_B
+  file_extracted: True
+  agent_alive: True
+  actions_used: 73
+  actions_left: 27
+
